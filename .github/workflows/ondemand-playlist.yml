@@ -1,0 +1,25 @@
+name: ondemand-playlist
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      ONDEMAND_COOKIE: ${{ secrets.ONDEMAND_COOKIE }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Genera playlist
+        run: python generate_m3u.py
+      - name: Commit playlist e status
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add playlist.m3u status.json || true
+          git diff --cached --quiet || git commit -m "update: $(date -u +%F_%H:%M)" && git push
