@@ -1,0 +1,180 @@
+{
+  "summary": {
+    "channels_total": 13,
+    "channels_enabled": 13,
+    "streams_total": 13,
+    "streams_generated": 1,
+    "streams_failed": 12
+  },
+  "channels": {
+    "Sky Sport 24": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-24'"
+        }
+      ]
+    },
+    "Sky Sport Uno": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-uno'"
+        }
+      ]
+    },
+    "Sky Sport Calcio": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-calcio'"
+        }
+      ]
+    },
+    "Sky Sport Tennis": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-tennis'"
+        }
+      ]
+    },
+    "Sky Sport Basket": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-basket'"
+        }
+      ]
+    },
+    "Sky Sport Arena": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-arena'"
+        }
+      ]
+    },
+    "Sky Sport Max": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-max'"
+        }
+      ]
+    },
+    "Sky Sport F1": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-f1'"
+        }
+      ]
+    },
+    "Sky Sport MotoGP": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'sky-sport-motogp'"
+        }
+      ]
+    },
+    "Sky Sport Golf": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=247-dl-70"
+        }
+      ]
+    },
+    "DAZN 1": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'dazn-1'"
+        }
+      ]
+    },
+    "Eurosport 1": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'eurosport-1'"
+        }
+      ]
+    },
+    "Eurosport 2": {
+      "enabled": true,
+      "streams": [
+        {
+          "name": "OnDemand",
+          "provider": "ondemand",
+          "priority": 1,
+          "source_url_configured": false,
+          "status": "error",
+          "error": "OnDemand: nessun match per 'eurosport-2'"
+        }
+      ]
+    }
+  }
+}
