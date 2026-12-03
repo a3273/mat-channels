@@ -3,8 +3,8 @@
     "channels_total": 13,
     "channels_enabled": 13,
     "streams_total": 13,
-    "streams_generated": 1,
-    "streams_failed": 12
+    "streams_generated": 13,
+    "streams_failed": 0
   },
   "channels": {
     "Sky Sport 24": {
@@ -15,8 +15,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-24'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=46596baa6c"
         }
       ]
     },
@@ -28,8 +28,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-uno'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=fc99d7d201"
         }
       ]
     },
@@ -41,8 +41,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-calcio'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=65ecd300d6"
         }
       ]
     },
@@ -54,8 +54,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-tennis'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=b35a22d11e"
         }
       ]
     },
@@ -67,8 +67,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-basket'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=4b66a198e6"
         }
       ]
     },
@@ -80,8 +80,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-arena'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=39c6342e0b"
         }
       ]
     },
@@ -93,8 +93,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-max'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=661984d06f"
         }
       ]
     },
@@ -106,8 +106,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-f1'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=c4e8c19b80"
         }
       ]
     },
@@ -119,8 +119,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'sky-sport-motogp'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=075debc188"
         }
       ]
     },
@@ -133,7 +133,7 @@
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=247-dl-70"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=0ddce47ac8"
         }
       ]
     },
@@ -145,8 +145,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'dazn-1'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=702329d6bf"
         }
       ]
     },
@@ -158,8 +158,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'eurosport-1'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=3f88471090"
         }
       ]
     },
@@ -171,8 +171,8 @@
           "provider": "ondemand",
           "priority": 1,
           "source_url_configured": false,
-          "status": "error",
-          "error": "OnDemand: nessun match per 'eurosport-2'"
+          "status": "resolved",
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=e696623d3d"
         }
       ]
     }
