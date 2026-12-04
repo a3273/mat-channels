@@ -5,7 +5,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-24-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport 24", "ond_id": "46596baa6c", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport 24", "url": "" }
       ]
     },
     {
@@ -13,7 +13,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-uno-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport uno", "ond_id": "fc99d7d201", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport uno", "url": "" }
       ]
     },
     {
@@ -21,7 +21,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-calcio-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport calcio", "ond_id": "65ecd300d6", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport calcio", "url": "" }
       ]
     },
     {
@@ -29,7 +29,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-tennis-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport tennis", "ond_id": "b35a22d11e", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport tennis", "url": "" }
       ]
     },
     {
@@ -37,7 +37,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-nba-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport basket", "ond_id": "4b66a198e6", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport basket", "url": "" }
       ]
     },
     {
@@ -45,7 +45,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-arena-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport arena", "ond_id": "39c6342e0b", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport arena", "url": "" }
       ]
     },
     {
@@ -53,7 +53,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport max", "ond_id": "661984d06f", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport max", "url": "" }
       ]
     },
     {
@@ -61,7 +61,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-f1-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport f1", "ond_id": "c4e8c19b80", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport f1", "url": "" }
       ]
     },
     {
@@ -69,7 +69,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-motogp-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sport motogp", "ond_id": "075debc188", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport motogp", "url": "" }
       ]
     },
     {
@@ -77,7 +77,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-golf-it.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "sky sports golf", "ond_id": "0ddce47ac8", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "sky sport golf", "url": "" }
       ]
     },
     {
@@ -85,7 +85,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "dazn zona", "ond_id": "702329d6bf", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "dazn 1", "url": "" }
       ]
     },
     {
@@ -93,7 +93,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "eurosport 1", "ond_id": "3f88471090", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "eurosport 1", "url": "" }
       ]
     },
     {
@@ -101,7 +101,7 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png",
       "group": "Italy",
       "streams": [
-        { "name": "OnDemand", "provider": "ondemand", "priority": 1, "query": "eurosport 2", "ond_id": "e696623d3d", "url": "" }
+        { "name": "Matchora", "provider": "matchora", "priority": 1, "query": "eurosport 2", "url": "" }
       ]
     }
   ]
