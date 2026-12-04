@@ -11,12 +11,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=46596baa6c"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%2024"
         }
       ]
     },
@@ -24,12 +24,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=fc99d7d201"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20uno"
         }
       ]
     },
@@ -37,12 +37,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=65ecd300d6"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20calcio"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=b35a22d11e"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20tennis"
         }
       ]
     },
@@ -63,12 +63,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=4b66a198e6"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20basket"
         }
       ]
     },
@@ -76,12 +76,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=39c6342e0b"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20arena"
         }
       ]
     },
@@ -89,12 +89,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=661984d06f"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20max"
         }
       ]
     },
@@ -102,12 +102,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=c4e8c19b80"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20f1"
         }
       ]
     },
@@ -115,12 +115,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=075debc188"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20motogp"
         }
       ]
     },
@@ -128,12 +128,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=0ddce47ac8"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=sky%20sport%20golf"
         }
       ]
     },
@@ -141,12 +141,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=702329d6bf"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=dazn%201"
         }
       ]
     },
@@ -154,12 +154,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=3f88471090"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=eurosport%201"
         }
       ]
     },
@@ -167,12 +167,12 @@
       "enabled": true,
       "streams": [
         {
-          "name": "OnDemand",
-          "provider": "ondemand",
+          "name": "Matchora",
+          "provider": "matchora",
           "priority": 1,
           "source_url_configured": false,
           "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/ondemand?id=e696623d3d"
+          "url": "https://resolvers.simone-scorrano-2011.workers.dev/matchora?ch=eurosport%202"
         }
       ]
     }
