@@ -2,7 +2,6 @@
 Generatore playlist M3U - architettura provider.
 Legge channels.json, carica providers.<nome> per ogni stream,
 risolve e scrive playlist.m3u con URL diretti.
-(Identico agli altri repo: daddy-channels / ntv-channels / vavoo-channels)
 """
 
 import importlib
